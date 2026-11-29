@@ -122,7 +122,7 @@ SalesPulse/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/SalesPulse.git
+git clone https://github.com/SristiSrijan87/SalesPulse.git
 cd SalesPulse
 ```
 
