@@ -1,0 +1,754 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Discount
+ORD-10717,2025-12-02,"Ultra-Wide 34"" Monitor",Electronics,South,1,435.95,0.0
+ORD-10652,2023-08-30,Minimalist Bookshelf,Furniture,West,3,152.31,0.05
+ORD-10372,2024-02-14,Adjustable LED Desk Lamp,Furniture,West,3,38.71,0.0
+ORD-10078,2025-03-09,Fast Wireless Charging Pad,Accessories,South,3,25.09,0.15
+ORD-10213,2023-11-14,Ergonomic Wireless Mouse,Electronics,Central,2,51.43,0.15
+ORD-10595,2023-01-12,Mechanical Gaming Keyboard,Electronics,Central,1,125.24,0.05
+ORD-10570,2025-04-06,Adjustable LED Desk Lamp,Furniture,Central,4,40.19,0.15
+ORD-10251,2024-12-12,Premium Gel Pen Pack (10x),Office Supplies,South,5,15.05,0.0
+ORD-10312,2025-04-30,Electric Standing Desk,Furniture,North,3,502.93,0.05
+ORD-10689,2023-12-24,Waterproof Laptop Sleeve,Accessories,West,3,29.56,0.1
+ORD-10516,2024-12-17,Ergonomic Wireless Mouse,Electronics,North,3,51.96,0.2
+ORD-10686,2025-03-26,Smartphone Pro,Electronics,North,4,860.39,0.1
+ORD-10347,2025-03-23,"Ultra-Wide 34"" Monitor",Electronics,South,1,428.23,0.2
+ORD-10720,2023-11-14,Electric Standing Desk,Furniture,Central,2,487.43,0.2
+ORD-10619,2024-11-08,Ergonomic Mesh Chair,Furniture,East,2,268.79,0.0
+ORD-10102,2025-09-18,Noise-Cancelling Headphones,Electronics,North,2,209.52,0.05
+ORD-10532,2025-08-21,Mechanical Gaming Keyboard,Electronics,West,6,120.99,0.0
+ORD-10542,2023-10-02,"Ultra-Wide 34"" Monitor",Electronics,North,1,423.94,0.1
+ORD-10098,2025-07-06,Laser Multifunction Printer,Office Supplies,East,2,225.26,0.0
+ORD-10197,2025-11-11,Premium Gel Pen Pack (10x),Office Supplies,East,5,15.0,0.05
+ORD-10466,2025-02-22,Steel Desk Organizer,Office Supplies,Central,3,29.93,0.05
+ORD-10397,2025-10-11,Electric Standing Desk,Furniture,East,1,503.63,0.15
+ORD-10381,2023-10-18,"Smart 4K TV 55""",Electronics,East,1,547.53,0.1
+ORD-10548,2024-07-06,Heavy-Duty Cross-Cut Shredder,Office Supplies,Central,5,89.26,0.15
+ORD-10363,2024-12-25,Adjustable LED Desk Lamp,Furniture,North,1,40.38,0.1
+ORD-10040,2025-05-08,Premium Gel Pen Pack (10x),Office Supplies,East,6,15.02,0.0
+ORD-10616,2024-03-09,Adjustable LED Desk Lamp,Furniture,East,1,38.56,0.15
+ORD-10212,2024-01-05,Waterproof Laptop Sleeve,Accessories,South,2,31.33,0.0
+ORD-10432,2024-05-15,"Ultra-Wide 34"" Monitor",Electronics,East,2,413.48,0.0
+ORD-10156,2024-11-02,USB-C 7-in-1 Hub,Accessories,East,2,46.67,0.1
+ORD-10119,2025-11-28,Steel Desk Organizer,Office Supplies,West,2,29.03,0.2
+ORD-10406,2024-07-04,Executive Spiral Notebook Set,Office Supplies,West,2,19.89,0.0
+ORD-10494,2025-03-04,"Ultra-Wide 34"" Monitor",Electronics,West,2,424.37,0.05
+ORD-10221,2023-07-07,USB-C 7-in-1 Hub,Accessories,West,5,47.45,0.0
+ORD-10750,2025-06-08,Electric Standing Desk,Furniture,Central,1,518.48,0.2
+ORD-10585,2025-05-04,Premium Gel Pen Pack (10x),Office Supplies,Central,4,14.67,0.0
+ORD-10110,2023-05-04,Laser Multifunction Printer,Office Supplies,East,1,240.28,0.0
+ORD-10659,2025-06-10,"Smart 4K TV 55""",Electronics,West,1,534.69,0.0
+ORD-10607,2023-02-18,Executive Leather Chair,Furniture,East,1,333.82,0.0
+ORD-10248,2024-01-17,Minimalist Bookshelf,Furniture,West,1,156.19,0.05
+ORD-10276,2025-01-18,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,2,90.91,0.0
+ORD-10603,2025-11-07,Electric Standing Desk,Furniture,Central,3,489.81,0.05
+ORD-10740,2025-12-29,Fast Wireless Charging Pad,Accessories,East,5,26.07,0.15
+ORD-10611,2023-08-06,Mechanical Gaming Keyboard,Electronics,West,1,117.61,0.1
+ORD-10533,2024-02-03,Minimalist Bookshelf,Furniture,South,2,150.44,0.0
+ORD-10034,2025-04-12,Ergonomic Mesh Chair,Furniture,West,5,290.2,0.0
+ORD-10214,2023-03-19,Premium Gel Pen Pack (10x),Office Supplies,South,1,14.44,0.0
+ORD-10624,2023-06-17,USB-C 7-in-1 Hub,Accessories,North,1,47.79,0.2
+ORD-10082,2025-02-15,"Ultra-Wide 34"" Monitor",Electronics,East,3,422.54,0.1
+ORD-10427,2023-12-20,Laser Multifunction Printer,Office Supplies,South,1,218.87,0.05
+ORD-10721,2024-11-24,Portable 1TB SSD,Accessories,Central,2,105.15,0.2
+ORD-10734,2023-06-13,Electric Standing Desk,Furniture,East,3,493.04,0.1
+ORD-10732,2025-03-06,Premium Gel Pen Pack (10x),Office Supplies,East,2,15.18,0.0
+ORD-10654,2025-01-18,Executive Spiral Notebook Set,Office Supplies,West,2,20.5,0.15
+ORD-10011,2024-03-25,Laser Multifunction Printer,Office Supplies,West,1,223.76,0.05
+ORD-10134,2025-03-01,USB-C 7-in-1 Hub,Accessories,Central,1,45.97,0.15
+ORD-10409,2025-03-25,"Ultra-Wide 34"" Monitor",Electronics,East,2,443.96,0.05
+ORD-10032,2025-07-07,Smartphone Pro,Electronics,West,1,880.06,0.0
+ORD-10431,2024-10-31,Electric Standing Desk,Furniture,North,2,490.5,0.0
+ORD-10159,2025-05-08,Ergonomic Mesh Chair,Furniture,Central,3,290.78,0.1
+ORD-10149,2024-01-25,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,5,91.14,0.2
+ORD-10079,2025-09-26,"Ultra-Wide 34"" Monitor",Electronics,West,1,429.37,0.2
+ORD-10067,2024-04-05,USB-C 7-in-1 Hub,Accessories,Central,1,43.8,0.1
+ORD-10055,2024-02-13,Fast Wireless Charging Pad,Accessories,South,4,24.61,0.0
+ORD-10175,2025-05-30,Ergonomic Mesh Chair,Furniture,West,4,277.58,0.1
+ORD-10307,2023-11-10,Adjustable LED Desk Lamp,Furniture,Central,3,39.48,0.1
+ORD-10602,2024-06-09,Executive Leather Chair,Furniture,Central,2,333.36,0.05
+ORD-10293,2024-04-07,Laser Multifunction Printer,Office Supplies,North,1,220.79,0.1
+ORD-10066,2023-06-23,Mechanical Gaming Keyboard,Electronics,East,1,121.59,0.0
+ORD-10002,2023-06-28,Electric Standing Desk,Furniture,Central,1,476.48,0.15
+ORD-10480,2025-03-12,1080p HD Pro Webcam,Accessories,South,2,66.72,0.15
+ORD-10303,2024-10-24,Portable 1TB SSD,Accessories,East,1,107.36,0.05
+ORD-10479,2023-12-26,Executive Leather Chair,Furniture,Central,3,336.95,0.2
+ORD-10353,2024-10-06,Smartphone Pro,Electronics,West,3,907.82,0.2
+ORD-10498,2024-04-27,Electric Standing Desk,Furniture,Central,4,494.73,0.0
+ORD-10671,2024-05-23,"Ultra-Wide 34"" Monitor",Electronics,Central,4,437.46,0.0
+ORD-10678,2023-03-08,Minimalist Bookshelf,Furniture,North,3,155.4,0.1
+ORD-10077,2023-02-10,1080p HD Pro Webcam,Accessories,East,1,69.15,0.05
+ORD-10704,2025-09-04,Ergonomic Wireless Mouse,Electronics,North,1,49.64,0.0
+ORD-10073,2025-08-30,Ergonomic Mesh Chair,Furniture,West,1,289.51,0.15
+ORD-10216,2024-08-06,Executive Spiral Notebook Set,Office Supplies,South,1,19.46,0.1
+ORD-10586,2023-08-07,Smartphone Pro,Electronics,South,1,859.77,0.05
+ORD-10165,2024-03-18,USB-C 7-in-1 Hub,Accessories,North,1,45.2,0.15
+ORD-10064,2024-09-08,Electric Standing Desk,Furniture,Central,1,490.18,0.15
+ORD-10645,2023-05-21,"Ultra-Wide 34"" Monitor",Electronics,Central,1,414.18,0.15
+ORD-10265,2023-11-20,Minimalist Bookshelf,Furniture,East,1,149.46,0.0
+ORD-10050,2023-11-02,Executive Leather Chair,Furniture,North,1,352.88,0.0
+ORD-10358,2024-04-12,Minimalist Bookshelf,Furniture,West,3,148.97,0.2
+ORD-10315,2023-03-06,Smartphone Pro,Electronics,West,3,924.2,0.2
+ORD-10693,2024-07-09,Waterproof Laptop Sleeve,Accessories,West,2,30.73,0.1
+ORD-10722,2023-08-08,Smartphone Pro,Electronics,East,2,883.5,0.2
+ORD-10121,2025-04-23,Steel Desk Organizer,Office Supplies,North,2,30.48,0.15
+ORD-10255,2025-04-18,Portable 1TB SSD,Accessories,West,1,105.87,0.0
+ORD-10008,2024-04-21,Fast Wireless Charging Pad,Accessories,South,2,24.44,0.05
+ORD-10200,2024-10-23,Waterproof Laptop Sleeve,Accessories,East,1,28.94,0.1
+ORD-10024,2025-12-16,Fast Wireless Charging Pad,Accessories,South,5,26.15,0.2
+ORD-10458,2023-01-25,Ergonomic Wireless Mouse,Electronics,East,1,52.4,0.1
+ORD-10749,2023-03-18,Premium Gel Pen Pack (10x),Office Supplies,East,3,14.81,0.05
+ORD-10345,2024-08-10,Ergonomic Wireless Mouse,Electronics,North,2,50.98,0.0
+ORD-10232,2024-05-08,Laser Multifunction Printer,Office Supplies,South,3,236.23,0.05
+ORD-10681,2024-12-03,Minimalist Bookshelf,Furniture,East,2,148.85,0.05
+ORD-10569,2025-10-17,Electric Standing Desk,Furniture,North,3,524.02,0.0
+ORD-10209,2023-11-04,Noise-Cancelling Headphones,Electronics,West,5,203.26,0.05
+ORD-10376,2023-03-17,Steel Desk Organizer,Office Supplies,North,4,30.59,0.15
+ORD-10087,2023-12-02,Portable 1TB SSD,Accessories,West,5,110.86,0.15
+ORD-10282,2023-04-16,Ergonomic Mesh Chair,Furniture,South,3,280.67,0.1
+ORD-10003,2023-02-24,Adjustable LED Desk Lamp,Furniture,North,2,39.67,0.05
+ORD-10362,2024-01-19,Adjustable LED Desk Lamp,Furniture,North,2,40.21,0.0
+ORD-10166,2024-07-21,USB-C 7-in-1 Hub,Accessories,North,2,48.23,0.0
+ORD-10031,2023-05-05,Executive Leather Chair,Furniture,South,1,360.51,0.0
+ORD-10626,2024-03-11,1080p HD Pro Webcam,Accessories,West,5,68.31,0.15
+ORD-10716,2025-03-07,Steel Desk Organizer,Office Supplies,North,1,31.3,0.2
+ORD-10450,2023-06-03,Electric Standing Desk,Furniture,East,8,496.74,0.0
+ORD-10535,2024-01-05,Executive Spiral Notebook Set,Office Supplies,North,10,19.66,0.05
+ORD-10555,2025-05-22,Laser Multifunction Printer,Office Supplies,South,5,238.07,0.0
+ORD-10423,2024-08-06,Laser Multifunction Printer,Office Supplies,South,3,237.99,0.05
+ORD-10441,2025-02-02,Mechanical Gaming Keyboard,Electronics,North,1,124.81,0.15
+ORD-10389,2025-03-14,Executive Leather Chair,Furniture,East,2,344.81,0.0
+ORD-10684,2023-11-03,Electric Standing Desk,Furniture,Central,2,483.82,0.2
+ORD-10430,2023-06-21,Noise-Cancelling Headphones,Electronics,Central,8,208.41,0.0
+ORD-10471,2024-04-29,Executive Leather Chair,Furniture,East,1,364.48,0.2
+ORD-10622,2024-07-20,USB-C 7-in-1 Hub,Accessories,West,1,46.82,0.1
+ORD-10692,2024-12-04,"Smart 4K TV 55""",Electronics,West,3,558.41,0.15
+ORD-10085,2023-11-09,"Ultra-Wide 34"" Monitor",Electronics,West,2,437.28,0.0
+ORD-10418,2024-10-03,Executive Leather Chair,Furniture,South,3,337.29,0.0
+ORD-10080,2023-12-05,USB-C 7-in-1 Hub,Accessories,Central,2,48.2,0.1
+ORD-10711,2023-11-05,Smartphone Pro,Electronics,East,1,885.76,0.1
+ORD-10741,2025-01-31,Minimalist Bookshelf,Furniture,Central,1,154.88,0.0
+ORD-10228,2024-05-10,Steel Desk Organizer,Office Supplies,Central,2,29.78,0.0
+ORD-10267,2023-08-06,"Ultra-Wide 34"" Monitor",Electronics,North,2,413.76,0.0
+ORD-10488,2025-09-15,Executive Spiral Notebook Set,Office Supplies,South,1,20.87,0.1
+ORD-10193,2023-02-08,Electric Standing Desk,Furniture,West,2,518.1,0.15
+ORD-10056,2023-02-18,Executive Spiral Notebook Set,Office Supplies,East,4,19.65,
+ORD-10261,2023-11-12,Noise-Cancelling Headphones,Electronics,North,2,204.4,0.15
+ORD-10630,2025-09-17,Portable 1TB SSD,Accessories,East,2,106.9,0.0
+ORD-10522,2023-07-29,Mechanical Gaming Keyboard,Electronics,Central,4,125.59,0.15
+ORD-10328,2024-04-06,Mechanical Gaming Keyboard,Electronics,Central,2,115.72,0.0
+ORD-10301,2024-08-27,Ergonomic Mesh Chair,Furniture,West,4,270.9,0.1
+ORD-10332,2024-03-20,Executive Leather Chair,Furniture,South,5,343.1,0.0
+ORD-10061,2025-01-15,Executive Leather Chair,Furniture,East,3,354.3,0.0
+ORD-10417,2023-09-28,Ergonomic Mesh Chair,Furniture,North,3,276.72,0.0
+ORD-10560,2025-09-15,Fast Wireless Charging Pad,Accessories,Central,1,24.19,0.05
+ORD-10618,2023-05-30,"MacBook Pro 14""",Electronics,West,1,1267.58,0.15
+ORD-10324,2024-10-18,Smartphone Pro,Electronics,East,2,943.7,0.1
+ORD-10182,2025-05-28,1080p HD Pro Webcam,Accessories,Central,2,70.78,0.0
+ORD-10568,2025-04-05,Portable 1TB SSD,Accessories,North,4,109.54,0.1
+ORD-10333,2023-08-29,Executive Spiral Notebook Set,Office Supplies,South,3,20.82,0.2
+ORD-10091,2023-01-26,Fast Wireless Charging Pad,Accessories,West,8,24.0,0.2
+ORD-10357,2025-03-23,Waterproof Laptop Sleeve,Accessories,West,1,28.58,0.1
+ORD-10653,2025-01-11,"Ultra-Wide 34"" Monitor",Electronics,West,1,436.51,0.15
+ORD-10070,2024-03-24,Mechanical Gaming Keyboard,Electronics,North,1,120.21,0.0
+ORD-10587,2024-08-09,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,3,93.04,0.05
+ORD-10132,2025-02-11,Executive Leather Chair,Furniture,Central,10,362.93,0.0
+ORD-10045,2023-01-17,Premium Gel Pen Pack (10x),Office Supplies,East,3,14.69,0.0
+ORD-10071,2025-07-23,"Ultra-Wide 34"" Monitor",Electronics,East,10,437.2,0.15
+ORD-10582,2025-04-25,Premium Gel Pen Pack (10x),Office Supplies,Central,3,14.69,0.05
+ORD-10211,2025-12-14,Mechanical Gaming Keyboard,Electronics,East,1,119.07,0.05
+ORD-10676,2024-10-07,Adjustable LED Desk Lamp,Furniture,East,2,41.46,0.15
+ORD-10435,2023-03-02,"Ultra-Wide 34"" Monitor",Electronics,Central,1,420.19,0.2
+ORD-10136,2025-04-19,USB-C 7-in-1 Hub,Accessories,East,3,44.03,0.05
+ORD-10297,2025-03-24,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,8,93.92,0.05
+ORD-10029,2025-08-26,"Ultra-Wide 34"" Monitor",Electronics,West,1,443.21,0.0
+ORD-10356,2024-12-09,"Ultra-Wide 34"" Monitor",Electronics,Central,1,418.47,0.15
+ORD-10627,2023-11-01,Ergonomic Mesh Chair,Furniture,South,2,290.95,0.05
+ORD-10465,2025-05-08,Ergonomic Wireless Mouse,Electronics,North,2,50.12,0.15
+ORD-10137,2025-03-25,Steel Desk Organizer,Office Supplies,East,4,31.05,0.1
+ORD-10440,2025-05-08,Smartphone Pro,Electronics,North,3,892.45,0.05
+ORD-10007,2025-01-10,Electric Standing Desk,Furniture,North,1,477.28,0.05
+ORD-10368,2024-09-15,"Ultra-Wide 34"" Monitor",Electronics,West,2,422.78,0.05
+ORD-10074,2024-05-04,"MacBook Pro 14""",Electronics,East,1,1327.75,0.05
+ORD-10240,2025-05-31,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,1,90.4,0.0
+ORD-10677,2025-03-25,Noise-Cancelling Headphones,Electronics,West,2,192.56,0.1
+ORD-10146,2023-08-07,Noise-Cancelling Headphones,Electronics,East,1,197.17,0.2
+ORD-10249,2024-03-15,Waterproof Laptop Sleeve,Accessories,North,10,30.57,0.0
+ORD-10339,2024-06-11,Executive Spiral Notebook Set,Office Supplies,West,2,20.92,0.1
+ORD-10133,2025-02-23,Ergonomic Wireless Mouse,Electronics,West,1,49.54,0.1
+ORD-10329,2025-04-25,1080p HD Pro Webcam,Accessories,South,1,70.2,0.05
+ORD-10408,2023-07-10,Executive Spiral Notebook Set,Office Supplies,Central,3,20.26,0.0
+ORD-10705,2025-02-04,Noise-Cancelling Headphones,Electronics,West,1,198.73,0.2
+ORD-10042,2023-01-20,Adjustable LED Desk Lamp,Furniture,Central,1,41.97,0.0
+ORD-10109,2025-12-06,Minimalist Bookshelf,Furniture,East,2,146.95,0.1
+ORD-10300,2024-11-08,"Ultra-Wide 34"" Monitor",Electronics,East,3,436.37,0.0
+ORD-10057,2025-11-09,Adjustable LED Desk Lamp,Furniture,South,1,39.31,0.05
+ORD-10502,2023-06-28,Minimalist Bookshelf,Furniture,West,4,150.77,0.15
+ORD-10336,2024-10-17,Waterproof Laptop Sleeve,Accessories,South,1,29.43,0.0
+ORD-10592,2025-01-23,Premium Gel Pen Pack (10x),Office Supplies,South,1,15.35,0.2
+ORD-10559,2023-09-29,Laser Multifunction Printer,Office Supplies,West,4,241.07,0.0
+ORD-10536,2023-01-10,Ergonomic Mesh Chair,Furniture,West,1,287.3,0.0
+ORD-10025,2024-09-30,Executive Leather Chair,Furniture,South,2,347.82,0.0
+ORD-10205,2024-12-04,Portable 1TB SSD,Accessories,West,1,110.04,0.0
+ORD-10219,2023-04-17,Steel Desk Organizer,Office Supplies,North,1,30.15,0.15
+ORD-10396,2024-08-21,Smartphone Pro,Electronics,Central,1,903.37,0.1
+ORD-10335,2025-01-05,"Smart 4K TV 55""",Electronics,West,2,550.69,0.0
+ORD-10352,2023-06-02,Steel Desk Organizer,Office Supplies,South,2,31.19,0.0
+ORD-10111,2023-06-16,Smartphone Pro,Electronics,West,1,904.67,0.1
+ORD-10083,2025-05-13,"MacBook Pro 14""",Electronics,East,3,1296.13,0.0
+ORD-10052,2024-12-25,Executive Spiral Notebook Set,Office Supplies,South,3,20.94,0.0
+ORD-10424,2025-11-26,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,1,92.22,0.0
+ORD-10606,2024-02-26,Minimalist Bookshelf,Furniture,South,6,152.19,0.2
+ORD-10199,2023-12-29,Fast Wireless Charging Pad,Accessories,West,2,24.9,0.15
+ORD-10526,2024-10-16,Laser Multifunction Printer,Office Supplies,West,10,233.56,0.05
+ORD-10487,2024-12-01,"Ultra-Wide 34"" Monitor",Electronics,East,1,415.41,0.0
+ORD-10633,2024-07-14,Waterproof Laptop Sleeve,Accessories,West,2,30.23,0.1
+ORD-10334,2025-03-23,1080p HD Pro Webcam,Accessories,Central,1,68.74,0.1
+ORD-10140,2025-06-27,"Smart 4K TV 55""",Electronics,East,1,572.18,0.0
+ORD-10291,2025-09-08,Ergonomic Wireless Mouse,Electronics,East,6,50.18,0.2
+ORD-10236,2025-03-26,1080p HD Pro Webcam,Accessories,South,1,69.8,0.2
+ORD-10019,2025-10-22,Premium Gel Pen Pack (10x),Office Supplies,Central,4,15.61,0.05
+ORD-10550,2025-12-07,Waterproof Laptop Sleeve,Accessories,Central,1,30.6,0.0
+ORD-10141,2025-01-04,Ergonomic Mesh Chair,Furniture,South,2,272.83,0.2
+ORD-10501,2024-02-18,USB-C 7-in-1 Hub,Accessories,North,1,47.53,0.2
+ORD-10512,2025-04-06,Ergonomic Wireless Mouse,Electronics,South,2,50.11,0.0
+ORD-10084,2024-04-04,Laser Multifunction Printer,Office Supplies,North,6,235.84,0.0
+ORD-10062,2025-11-04,"Ultra-Wide 34"" Monitor",Electronics,South,3,422.52,0.15
+ORD-10287,2025-09-18,Smartphone Pro,Electronics,East,1,880.1,0.05
+ORD-10449,2025-07-27,Portable 1TB SSD,Accessories,West,2,110.88,0.2
+ORD-10030,2024-12-26,Minimalist Bookshelf,Furniture,North,1,155.45,0.2
+ORD-10426,2025-01-09,USB-C 7-in-1 Hub,Accessories,East,4,45.47,0.1
+ORD-10235,2024-08-23,Ergonomic Wireless Mouse,Electronics,Central,1,48.49,0.05
+ORD-10672,2024-01-01,Executive Leather Chair,Furniture,South,2,340.14,0.0
+ORD-10295,2025-09-04,Steel Desk Organizer,Office Supplies,Central,2,29.45,0.0
+ORD-10395,2025-10-04,Minimalist Bookshelf,Furniture,South,1,149.82,0.0
+ORD-10183,2024-07-01,"Smart 4K TV 55""",Electronics,East,1,561.14,0.05
+ORD-10573,2025-01-14,Laser Multifunction Printer,Office Supplies,East,3,220.73,0.0
+ORD-10266,2024-10-15,Steel Desk Organizer,Office Supplies,Central,1,31.42,0.05
+ORD-10714,2023-01-26,Ergonomic Wireless Mouse,Electronics,South,1,51.06,0.1
+ORD-10224,2023-03-20,Ergonomic Wireless Mouse,Electronics,West,4,49.85,0.2
+ORD-10444,2024-05-11,Adjustable LED Desk Lamp,Furniture,Central,10,41.88,0.0
+ORD-10590,2023-04-07,Fast Wireless Charging Pad,Accessories,East,3,24.78,0.2
+ORD-10327,2025-05-02,Executive Leather Chair,Furniture,South,3,345.67,0.1
+ORD-10437,2025-01-23,Ergonomic Wireless Mouse,Electronics,North,2,48.0,0.2
+ORD-10599,2024-03-29,Waterproof Laptop Sleeve,Accessories,Central,1,29.48,0.15
+ORD-10210,2023-09-22,Electric Standing Desk,Furniture,South,1,490.47,0.05
+ORD-10405,2023-10-27,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,3,92.34,0.1
+ORD-10433,2023-12-26,Mechanical Gaming Keyboard,Electronics,East,1,115.64,0.1
+ORD-10177,2023-05-18,"MacBook Pro 14""",Electronics,East,1,1247.11,0.2
+ORD-10513,2024-02-16,USB-C 7-in-1 Hub,Accessories,South,1,43.84,0.05
+ORD-10591,2023-04-21,"Smart 4K TV 55""",Electronics,South,4,533.66,0.1
+ORD-10463,2024-07-27,Ergonomic Mesh Chair,Furniture,East,2,266.96,0.0
+ORD-10552,2023-08-15,Fast Wireless Charging Pad,Accessories,North,1,24.11,0.15
+ORD-10604,2023-06-18,USB-C 7-in-1 Hub,Accessories,North,3,48.16,0.15
+ORD-10138,2025-09-26,Portable 1TB SSD,Accessories,East,1,111.28,0.2
+ORD-10292,2023-10-09,Mechanical Gaming Keyboard,Electronics,Central,1,121.03,0.2
+ORD-10706,2025-02-13,"MacBook Pro 14""",Electronics,East,1,1289.88,0.15
+ORD-10668,2024-05-27,Executive Spiral Notebook Set,Office Supplies,West,3,20.12,0.05
+ORD-10164,2023-09-15,Heavy-Duty Cross-Cut Shredder,Office Supplies,Central,3,86.11,0.0
+ORD-10341,2023-05-01,Electric Standing Desk,Furniture,West,3,522.25,0.0
+ORD-10663,2023-03-15,Electric Standing Desk,Furniture,West,1,523.77,0.05
+ORD-10075,2023-06-15,Smartphone Pro,Electronics,North,1,889.46,0.0
+ORD-10320,2023-08-20,Mechanical Gaming Keyboard,Electronics,South,3,119.02,0.0
+ORD-10731,2024-01-01,USB-C 7-in-1 Hub,Accessories,Central,1,44.18,0.0
+ORD-10245,2024-04-28,Steel Desk Organizer,Office Supplies,Central,6,29.58,0.0
+ORD-10330,2024-11-07,Executive Spiral Notebook Set,Office Supplies,South,1,20.68,0.2
+ORD-10382,2025-09-02,Mechanical Gaming Keyboard,Electronics,North,1,122.35,0.05
+ORD-10486,2023-11-30,Electric Standing Desk,Furniture,North,1,489.74,0.0
+ORD-10105,2023-07-30,1080p HD Pro Webcam,Accessories,South,2,68.48,0.05
+ORD-10115,2024-08-14,Minimalist Bookshelf,Furniture,Central,3,152.82,0.05
+ORD-10260,2023-09-14,Premium Gel Pen Pack (10x),Office Supplies,Central,2,15.04,0.0
+ORD-10093,2025-08-10,Adjustable LED Desk Lamp,Furniture,East,4,39.06,0.0
+ORD-10090,2023-03-26,"Ultra-Wide 34"" Monitor",Electronics,East,1,436.94,0.2
+ORD-10657,2023-07-25,"Ultra-Wide 34"" Monitor",Electronics,North,4,442.29,0.15
+ORD-10452,2024-07-10,Smartphone Pro,Electronics,South,3,867.24,0.0
+ORD-10699,2025-09-02,Adjustable LED Desk Lamp,Furniture,Central,2,41.73,0.0
+ORD-10429,2025-05-17,Laser Multifunction Printer,Office Supplies,East,2,233.22,0.0
+ORD-10434,2025-12-07,Executive Leather Chair,Furniture,North,1,338.33,0.05
+ORD-10012,2024-07-02,Noise-Cancelling Headphones,Electronics,West,1,207.52,
+ORD-10044,2023-11-20,Adjustable LED Desk Lamp,Furniture,Central,2,40.8,0.2
+ORD-10043,2024-06-27,"Smart 4K TV 55""",Electronics,East,4,570.94,0.05
+ORD-10168,2023-12-23,Smartphone Pro,Electronics,North,2,921.74,0.2
+ORD-10661,2025-10-09,Ergonomic Mesh Chair,Furniture,East,6,289.81,0.15
+ORD-10579,2025-09-16,USB-C 7-in-1 Hub,Accessories,North,1,46.87,0.0
+ORD-10361,2023-01-11,Fast Wireless Charging Pad,Accessories,North,1,24.64,0.0
+ORD-10179,2025-04-21,Minimalist Bookshelf,Furniture,Central,3,155.51,0.05
+ORD-10482,2023-12-10,Laser Multifunction Printer,Office Supplies,East,3,237.39,0.2
+ORD-10500,2023-12-09,USB-C 7-in-1 Hub,Accessories,West,2,44.27,0.2
+ORD-10178,2023-09-24,Adjustable LED Desk Lamp,Furniture,North,2,41.82,0.2
+ORD-10520,2024-09-17,Steel Desk Organizer,Office Supplies,West,1,29.76,0.05
+ORD-10527,2025-04-08,Electric Standing Desk,Furniture,East,10,504.14,0.0
+ORD-10258,2025-11-27,Smartphone Pro,Electronics,East,6,869.57,0.0
+ORD-10370,2025-09-08,"Ultra-Wide 34"" Monitor",Electronics,West,1,450.14,0.2
+ORD-10537,2023-06-30,"Ultra-Wide 34"" Monitor",Electronics,West,2,435.73,0.1
+ORD-10016,2023-05-11,Adjustable LED Desk Lamp,Furniture,North,2,41.97,0.15
+ORD-10457,2025-07-15,Adjustable LED Desk Lamp,Furniture,North,2,38.99,0.0
+ORD-10257,2024-01-08,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,5,89.38,0.0
+ORD-10325,2024-07-17,Noise-Cancelling Headphones,Electronics,West,5,207.58,0.2
+ORD-10343,2025-07-22,Adjustable LED Desk Lamp,Furniture,West,6,40.54,0.1
+ORD-10608,2023-05-25,Ergonomic Mesh Chair,Furniture,West,2,291.5,0.1
+ORD-10421,2023-10-14,Premium Gel Pen Pack (10x),Office Supplies,East,1,15.33,0.1
+ORD-10504,2023-11-03,Noise-Cancelling Headphones,Electronics,North,8,201.64,0.0
+ORD-10364,2024-08-20,Electric Standing Desk,Furniture,Central,2,511.23,0.0
+ORD-10746,2023-10-11,Noise-Cancelling Headphones,Electronics,North,1,194.99,0.05
+ORD-10546,2023-08-26,Minimalist Bookshelf,Furniture,South,1,144.34,0.2
+ORD-10010,2023-12-17,Ergonomic Mesh Chair,Furniture,Central,1,270.57,0.2
+ORD-10250,2023-10-05,Fast Wireless Charging Pad,Accessories,East,3,24.17,0.0
+ORD-10023,2025-12-26,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,6,91.43,0.0
+ORD-10222,2023-04-20,Executive Leather Chair,Furniture,South,10,340.74,0.05
+ORD-10514,2024-07-15,Minimalist Bookshelf,Furniture,North,2,150.07,0.0
+ORD-10665,2023-07-04,Adjustable LED Desk Lamp,Furniture,South,1,41.65,0.05
+ORD-10738,2025-04-30,Premium Gel Pen Pack (10x),Office Supplies,West,2,14.78,0.2
+ORD-10496,2023-06-25,Premium Gel Pen Pack (10x),Office Supplies,Central,3,14.86,0.0
+ORD-10631,2025-01-26,Mechanical Gaming Keyboard,Electronics,West,5,116.47,0.05
+ORD-10204,2024-01-21,"Ultra-Wide 34"" Monitor",Electronics,North,6,430.05,0.1
+ORD-10474,2025-12-14,Executive Leather Chair,Furniture,East,1,364.62,0.0
+ORD-10094,2025-07-12,"Ultra-Wide 34"" Monitor",Electronics,North,3,432.99,0.05
+ORD-10351,2023-03-29,Ergonomic Wireless Mouse,Electronics,North,2,50.95,0.05
+ORD-10394,2023-10-07,"Ultra-Wide 34"" Monitor",Electronics,West,2,449.93,0.1
+ORD-10447,2024-02-25,Ergonomic Mesh Chair,Furniture,East,8,277.74,0.0
+ORD-10285,2023-10-10,Adjustable LED Desk Lamp,Furniture,West,3,39.29,0.15
+ORD-10185,2023-07-07,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,2,88.88,0.0
+ORD-10610,2023-05-10,Premium Gel Pen Pack (10x),Office Supplies,Central,4,14.31,0.05
+ORD-10702,2023-07-03,Executive Leather Chair,Furniture,North,1,346.92,0.0
+ORD-10154,2025-01-19,"Ultra-Wide 34"" Monitor",Electronics,East,2,409.09,0.1
+ORD-10076,2025-04-29,Adjustable LED Desk Lamp,Furniture,West,1,39.85,0.1
+ORD-10399,2024-09-01,Portable 1TB SSD,Accessories,West,1,109.44,0.0
+ORD-10278,2025-11-21,Noise-Cancelling Headphones,Electronics,East,1,196.36,0.15
+ORD-10069,2024-05-14,Mechanical Gaming Keyboard,Electronics,West,3,114.06,0.0
+ORD-10451,2024-06-18,Fast Wireless Charging Pad,Accessories,West,3,25.49,0.05
+ORD-10189,2025-09-23,Executive Leather Chair,Furniture,North,1,334.08,0.15
+ORD-10272,2024-08-08,Electric Standing Desk,Furniture,East,5,496.54,0.2
+ORD-10237,2024-08-08,Electric Standing Desk,Furniture,East,1,518.28,0.0
+ORD-10089,2023-07-28,Steel Desk Organizer,Office Supplies,Central,2,31.04,0.0
+ORD-10640,2023-11-26,Noise-Cancelling Headphones,Electronics,South,2,190.77,0.0
+ORD-10118,2023-02-12,Waterproof Laptop Sleeve,Accessories,West,3,30.22,0.0
+ORD-10126,2023-01-29,Electric Standing Desk,Furniture,West,4,486.23,0.0
+ORD-10620,2025-09-22,Adjustable LED Desk Lamp,Furniture,Central,3,40.63,0.0
+ORD-10290,2023-10-27,"Smart 4K TV 55""",Electronics,East,1,575.03,0.1
+ORD-10239,2025-10-15,Adjustable LED Desk Lamp,Furniture,North,1,39.06,0.1
+ORD-10001,2023-08-17,"Smart 4K TV 55""",Electronics,Central,1,535.96,0.0
+ORD-10745,2025-11-13,Adjustable LED Desk Lamp,Furniture,South,1,38.61,0.05
+ORD-10337,2023-02-03,Noise-Cancelling Headphones,Electronics,South,2,201.57,0.0
+ORD-10658,2023-11-26,Electric Standing Desk,Furniture,Central,4,515.21,0.1
+ORD-10410,2024-11-22,Ergonomic Mesh Chair,Furniture,North,2,281.84,0.05
+ORD-10279,2024-11-19,Adjustable LED Desk Lamp,Furniture,West,3,40.12,0.05
+ORD-10589,2024-04-04,Premium Gel Pen Pack (10x),Office Supplies,East,2,14.82,0.2
+ORD-10117,2024-05-27,Smartphone Pro,Electronics,Central,4,941.56,0.15
+ORD-10229,2025-05-03,Mechanical Gaming Keyboard,Electronics,Central,8,115.02,0.0
+ORD-10369,2024-11-16,Adjustable LED Desk Lamp,Furniture,South,1,38.53,0.2
+ORD-10383,2023-08-24,"Smart 4K TV 55""",Electronics,South,3,558.13,0.0
+ORD-10275,2023-09-01,"MacBook Pro 14""",Electronics,Central,3,1286.2,0.05
+ORD-10319,2025-05-18,Ergonomic Mesh Chair,Furniture,South,1,272.92,0.05
+ORD-10518,2024-04-06,Steel Desk Organizer,Office Supplies,North,2,30.44,0.2
+ORD-10145,2025-05-18,Executive Spiral Notebook Set,Office Supplies,West,1,20.68,0.1
+ORD-10454,2025-07-14,"Smart 4K TV 55""",Electronics,East,1,569.38,0.2
+ORD-10446,2024-11-17,Mechanical Gaming Keyboard,Electronics,North,3,118.51,0.05
+ORD-10718,2023-08-20,"Ultra-Wide 34"" Monitor",Electronics,Central,1,422.44,0.05
+ORD-10551,2025-10-13,Fast Wireless Charging Pad,Accessories,North,1,24.57,0.2
+ORD-10269,2024-10-02,Smartphone Pro,Electronics,East,2,899.83,0.1
+ORD-10534,2024-02-15,Noise-Cancelling Headphones,Electronics,East,10,207.85,0.0
+ORD-10308,2024-03-23,Premium Gel Pen Pack (10x),Office Supplies,Central,1,15.55,0.1
+ORD-10311,2025-09-28,Noise-Cancelling Headphones,Electronics,Central,1,198.9,0.0
+ORD-10047,2024-02-21,Steel Desk Organizer,Office Supplies,North,1,30.01,0.0
+ORD-10350,2023-06-19,Minimalist Bookshelf,Furniture,Central,1,152.16,0.0
+ORD-10262,2023-02-28,Mechanical Gaming Keyboard,Electronics,Central,1,123.24,0.0
+ORD-10196,2023-06-11,Executive Leather Chair,Furniture,North,1,358.59,0.0
+ORD-10003,2023-02-24,Adjustable LED Desk Lamp,Furniture,North,2,39.67,0.05
+ORD-10632,2025-08-19,Portable 1TB SSD,Accessories,Central,2,104.93,0.0
+ORD-10108,2024-05-23,Ergonomic Wireless Mouse,Electronics,South,2,49.57,0.15
+ORD-10060,2025-11-30,1080p HD Pro Webcam,Accessories,South,6,71.3,0.2
+ORD-10697,2023-11-15,"Ultra-Wide 34"" Monitor",Electronics,West,1,421.79,0.05
+ORD-10576,2025-03-15,Ergonomic Wireless Mouse,Electronics,West,3,51.4,0.0
+ORD-10101,2024-10-08,Noise-Cancelling Headphones,Electronics,South,3,209.01,0.0
+ORD-10517,2024-08-06,"MacBook Pro 14""",Electronics,South,2,1256.17,0.0
+ORD-10675,2025-10-05,Premium Gel Pen Pack (10x),Office Supplies,Central,4,15.68,0.05
+ORD-10549,2023-08-30,Ergonomic Wireless Mouse,Electronics,East,1,48.02,0.0
+ORD-10400,2023-08-29,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,3,87.38,0.2
+ORD-10180,2024-10-01,Adjustable LED Desk Lamp,Furniture,South,1,40.02,0.1
+ORD-10305,2023-05-08,Executive Spiral Notebook Set,Office Supplies,East,2,19.6,0.15
+ORD-10378,2024-11-10,Fast Wireless Charging Pad,Accessories,Central,1,24.01,0.0
+ORD-10650,2023-07-20,Executive Leather Chair,Furniture,East,1,349.19,
+ORD-10725,2024-01-18,Executive Leather Chair,Furniture,Central,1,358.12,0.15
+ORD-10150,2024-09-24,Laser Multifunction Printer,Office Supplies,East,3,231.82,0.0
+ORD-10125,2025-09-19,Mechanical Gaming Keyboard,Electronics,East,1,121.3,0.0
+ORD-10598,2023-05-20,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,2,89.23,0.0
+ORD-10655,2024-01-02,Adjustable LED Desk Lamp,Furniture,East,10,39.93,0.15
+ORD-10186,2024-09-30,Premium Gel Pen Pack (10x),Office Supplies,South,5,15.13,0.0
+ORD-10508,2025-02-01,Ergonomic Wireless Mouse,Electronics,North,1,51.46,0.1
+ORD-10469,2023-07-25,Smartphone Pro,Electronics,North,4,878.98,0.2
+ORD-10412,2025-07-23,"Ultra-Wide 34"" Monitor",Electronics,East,3,417.19,0.0
+ORD-10743,2025-03-24,"MacBook Pro 14""",Electronics,South,2,1362.77,0.15
+ORD-10413,2023-11-22,Waterproof Laptop Sleeve,Accessories,East,1,28.77,0.0
+ORD-10322,2024-05-16,Executive Spiral Notebook Set,Office Supplies,South,2,19.87,0.0
+ORD-10354,2023-06-07,Noise-Cancelling Headphones,Electronics,Central,4,194.8,0.1
+ORD-10695,2024-03-07,"MacBook Pro 14""",Electronics,Central,6,1247.41,0.1
+ORD-10143,2023-10-21,Mechanical Gaming Keyboard,Electronics,West,1,117.04,0.0
+ORD-10478,2024-10-11,Noise-Cancelling Headphones,Electronics,South,5,203.86,0.05
+ORD-10142,2023-12-15,Noise-Cancelling Headphones,Electronics,West,2,207.41,0.0
+ORD-10744,2024-09-10,Smartphone Pro,Electronics,East,1,874.32,0.2
+ORD-10321,2024-02-27,Noise-Cancelling Headphones,Electronics,North,2,190.66,0.2
+ORD-10020,2024-02-12,Ergonomic Wireless Mouse,Electronics,North,6,48.3,0.15
+ORD-10173,2024-10-27,Adjustable LED Desk Lamp,Furniture,West,2,40.11,0.15
+ORD-10614,2023-01-23,Adjustable LED Desk Lamp,Furniture,Central,1,38.56,0.15
+ORD-10313,2025-03-21,"MacBook Pro 14""",Electronics,West,2,1331.94,0.0
+ORD-10391,2023-10-17,Minimalist Bookshelf,Furniture,South,2,151.44,0.1
+ORD-10748,2025-09-26,1080p HD Pro Webcam,Accessories,East,1,72.23,0.2
+ORD-10013,2025-03-21,Fast Wireless Charging Pad,Accessories,Central,1,24.1,0.2
+ORD-10306,2023-08-29,Steel Desk Organizer,Office Supplies,West,1,29.59,0.0
+ORD-10355,2024-11-10,Ergonomic Mesh Chair,Furniture,Central,3,288.12,0.0
+ORD-10026,2024-04-05,"MacBook Pro 14""",Electronics,North,1,1311.47,0.0
+ORD-10713,2024-06-29,Laser Multifunction Printer,Office Supplies,West,1,230.98,0.05
+ORD-10170,2023-03-30,Premium Gel Pen Pack (10x),Office Supplies,North,2,14.69,0.0
+ORD-10039,2025-04-06,Noise-Cancelling Headphones,Electronics,North,2,194.91,0.15
+ORD-10481,2023-08-02,USB-C 7-in-1 Hub,Accessories,East,1,45.21,0.05
+ORD-10246,2023-11-11,Steel Desk Organizer,Office Supplies,South,3,29.61,0.15
+ORD-10299,2025-12-09,Ergonomic Mesh Chair,Furniture,North,2,289.82,0.0
+ORD-10628,2025-08-09,Electric Standing Desk,Furniture,South,2,494.83,0.2
+ORD-10515,2024-05-10,Adjustable LED Desk Lamp,Furniture,Central,8,39.77,0.1
+ORD-10273,2025-04-05,Minimalist Bookshelf,Furniture,Central,2,143.26,0.05
+ORD-10577,2023-04-06,1080p HD Pro Webcam,Accessories,Central,5,67.35,0.1
+ORD-10155,2024-06-20,Executive Leather Chair,Furniture,Central,1,336.28,0.0
+ORD-10127,2023-08-29,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,3,89.98,0.15
+ORD-10538,2023-01-10,Smartphone Pro,Electronics,Central,6,920.75,0.05
+ORD-10342,2023-10-09,USB-C 7-in-1 Hub,Accessories,Central,1,44.0,0.0
+ORD-10288,2024-02-29,Executive Spiral Notebook Set,Office Supplies,East,1,19.62,0.2
+ORD-10114,2024-04-05,Steel Desk Organizer,Office Supplies,East,1,30.97,0.0
+ORD-10468,2024-07-29,"Ultra-Wide 34"" Monitor",Electronics,South,3,431.26,0.0
+ORD-10174,2023-07-23,Laser Multifunction Printer,Office Supplies,South,3,238.1,0.15
+ORD-10360,2023-11-12,Ergonomic Mesh Chair,Furniture,North,1,286.7,0.0
+ORD-10425,2025-10-10,Ergonomic Mesh Chair,Furniture,North,2,279.98,0.15
+ORD-10058,2024-06-27,Noise-Cancelling Headphones,Electronics,West,3,198.68,0.05
+ORD-10519,2025-08-28,USB-C 7-in-1 Hub,Accessories,Central,1,46.46,0.05
+ORD-10223,2023-02-27,"MacBook Pro 14""",Electronics,South,2,1344.08,0.0
+ORD-10281,2025-08-29,Mechanical Gaming Keyboard,Electronics,South,3,123.38,0.15
+ORD-10018,2024-08-24,Minimalist Bookshelf,Furniture,East,3,142.54,0.2
+ORD-10483,2025-07-03,Smartphone Pro,Electronics,North,1,877.45,0.05
+ORD-10323,2025-10-28,USB-C 7-in-1 Hub,Accessories,Central,3,47.44,0.05
+ORD-10256,2025-08-12,Steel Desk Organizer,Office Supplies,Central,4,28.88,0.15
+ORD-10495,2025-08-10,Ergonomic Wireless Mouse,Electronics,North,1,48.83,0.2
+ORD-10580,2025-03-04,Premium Gel Pen Pack (10x),Office Supplies,West,2,15.56,0.1
+ORD-10723,2025-06-17,Laser Multifunction Printer,Office Supplies,East,1,234.34,0.0
+ORD-10191,2023-09-03,Mechanical Gaming Keyboard,Electronics,South,1,119.16,0.15
+ORD-10116,2025-10-08,Adjustable LED Desk Lamp,Furniture,Central,2,38.15,0.05
+ORD-10667,2023-08-07,Adjustable LED Desk Lamp,Furniture,East,6,39.17,0.15
+ORD-10581,2024-05-23,"Smart 4K TV 55""",Electronics,South,2,575.87,0.0
+ORD-10095,2025-10-09,USB-C 7-in-1 Hub,Accessories,East,1,45.93,0.05
+ORD-10181,2023-08-10,Adjustable LED Desk Lamp,Furniture,South,3,39.46,0.15
+ORD-10302,2025-11-21,"Ultra-Wide 34"" Monitor",Electronics,West,1,437.27,0.0
+ORD-10507,2025-04-02,"Smart 4K TV 55""",Electronics,East,1,560.47,0.1
+ORD-10605,2023-05-15,Mechanical Gaming Keyboard,Electronics,North,4,123.27,0.1
+ORD-10528,2024-03-31,Executive Spiral Notebook Set,Office Supplies,East,3,20.8,0.15
+ORD-10634,2025-01-18,Electric Standing Desk,Furniture,Central,1,500.82,0.0
+ORD-10666,2024-02-03,Minimalist Bookshelf,Furniture,Central,1,151.11,0.1
+ORD-10691,2025-05-13,Premium Gel Pen Pack (10x),Office Supplies,South,5,14.85,0.0
+ORD-10006,2023-09-13,Fast Wireless Charging Pad,Accessories,Central,1,23.94,0.2
+ORD-10739,2023-08-02,Smartphone Pro,Electronics,South,2,904.49,0.2
+ORD-10046,2023-08-25,1080p HD Pro Webcam,Accessories,East,1,67.58,0.0
+ORD-10544,2023-09-10,Electric Standing Desk,Furniture,Central,2,493.75,0.15
+ORD-10571,2024-09-15,1080p HD Pro Webcam,Accessories,East,3,67.94,0.05
+ORD-10172,2023-06-15,Smartphone Pro,Electronics,Central,1,860.9,0.2
+ORD-10017,2023-08-23,Premium Gel Pen Pack (10x),Office Supplies,North,3,15.37,0.05
+ORD-10049,2023-11-27,Premium Gel Pen Pack (10x),Office Supplies,North,2,15.3,0.0
+ORD-10729,2024-01-24,Minimalist Bookshelf,Furniture,East,1,153.98,0.05
+ORD-10690,2023-06-10,Executive Leather Chair,Furniture,East,6,348.72,0.0
+ORD-10004,2023-11-23,Steel Desk Organizer,Office Supplies,North,1,29.32,0.05
+ORD-10543,2024-04-12,Smartphone Pro,Electronics,South,1,874.0,0.15
+ORD-10707,2024-08-06,Premium Gel Pen Pack (10x),Office Supplies,South,2,15.45,0.0
+ORD-10317,2023-06-14,Premium Gel Pen Pack (10x),Office Supplies,South,4,14.44,0.0
+ORD-10529,2023-12-15,1080p HD Pro Webcam,Accessories,East,1,67.76,0.0
+ORD-10448,2023-07-10,Smartphone Pro,Electronics,East,2,935.75,0.2
+ORD-10694,2023-12-09,"MacBook Pro 14""",Electronics,North,1,1251.25,0.05
+ORD-10284,2023-11-07,Ergonomic Mesh Chair,Furniture,North,3,277.48,0.1
+ORD-10097,2024-05-09,Executive Spiral Notebook Set,Office Supplies,West,1,20.1,0.1
+ORD-10286,2024-10-04,Fast Wireless Charging Pad,Accessories,East,1,26.02,0.05
+ORD-10491,2025-10-02,"Smart 4K TV 55""",Electronics,Central,1,522.7,0.2
+ORD-10226,2025-12-16,Executive Leather Chair,Furniture,West,1,340.81,0.0
+ORD-10027,2023-05-26,Laser Multifunction Printer,Office Supplies,North,5,223.76,0.05
+ORD-10594,2025-02-11,"Smart 4K TV 55""",Electronics,East,1,553.1,0.15
+ORD-10264,2025-09-16,Ergonomic Wireless Mouse,Electronics,North,1,50.91,0.0
+ORD-10438,2024-04-12,Laser Multifunction Printer,Office Supplies,North,4,219.5,0.0
+ORD-10051,2024-09-23,Electric Standing Desk,Furniture,North,1,519.94,0.0
+ORD-10365,2025-12-03,"Ultra-Wide 34"" Monitor",Electronics,West,1,415.78,0.05
+ORD-10230,2025-11-05,Premium Gel Pen Pack (10x),Office Supplies,North,1,15.07,0.1
+ORD-10038,2023-04-27,Portable 1TB SSD,Accessories,South,1,113.85,0.0
+ORD-10158,2023-07-19,Noise-Cancelling Headphones,Electronics,Central,2,192.7,0.2
+ORD-10238,2025-06-13,Fast Wireless Charging Pad,Accessories,West,1,25.98,0.0
+ORD-10724,2023-03-22,Minimalist Bookshelf,Furniture,South,2,150.88,0.1
+ORD-10375,2023-06-01,Adjustable LED Desk Lamp,Furniture,West,2,39.91,0.15
+ORD-10470,2024-03-25,Minimalist Bookshelf,Furniture,South,4,147.81,0.0
+ORD-10371,2024-05-11,"Smart 4K TV 55""",Electronics,Central,1,567.4,0.0
+ORD-10443,2023-06-26,Electric Standing Desk,Furniture,Central,1,493.44,0.05
+ORD-10726,2023-11-25,Smartphone Pro,Electronics,East,4,895.43,0.15
+ORD-10176,2023-07-14,"Smart 4K TV 55""",Electronics,West,1,559.07,0.0
+ORD-10641,2024-06-12,1080p HD Pro Webcam,Accessories,North,2,73.2,0.15
+ORD-10128,2025-04-30,Fast Wireless Charging Pad,Accessories,South,2,24.35,0.1
+ORD-10558,2025-02-28,Executive Spiral Notebook Set,Office Supplies,North,2,20.59,0.0
+ORD-10195,2025-01-11,Ergonomic Wireless Mouse,Electronics,Central,2,48.02,0.1
+ORD-10643,2024-03-25,1080p HD Pro Webcam,Accessories,Central,2,67.49,0.0
+ORD-10651,2025-04-16,"MacBook Pro 14""",Electronics,Central,3,1327.18,0.15
+ORD-10710,2023-07-29,Smartphone Pro,Electronics,North,3,919.36,0.0
+ORD-10660,2025-03-31,Premium Gel Pen Pack (10x),Office Supplies,South,8,14.67,0.0
+ORD-10531,2025-05-11,Steel Desk Organizer,Office Supplies,North,2,29.61,0.1
+ORD-10728,2025-01-15,Heavy-Duty Cross-Cut Shredder,Office Supplies,West,1,88.38,0.15
+ORD-10629,2023-12-06,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,1,89.51,0.15
+ORD-10649,2025-05-28,Ergonomic Wireless Mouse,Electronics,Central,3,49.9,0.05
+ORD-10068,2023-05-30,Adjustable LED Desk Lamp,Furniture,West,3,38.77,0.1
+ORD-10727,2025-07-18,Mechanical Gaming Keyboard,Electronics,Central,3,120.06,0.0
+ORD-10484,2023-01-03,"Ultra-Wide 34"" Monitor",Electronics,West,8,439.99,0.1
+ORD-10169,2025-09-02,Executive Leather Chair,Furniture,South,1,350.45,0.15
+ORD-10445,2024-05-17,"Ultra-Wide 34"" Monitor",Electronics,North,2,409.52,0.2
+ORD-10523,2024-08-01,"MacBook Pro 14""",Electronics,East,1,1297.62,0.05
+ORD-10163,2024-03-10,Premium Gel Pen Pack (10x),Office Supplies,South,1,15.7,0.05
+ORD-10310,2023-11-03,Ergonomic Wireless Mouse,Electronics,Central,1,50.09,0.0
+ORD-10194,2025-05-05,"Ultra-Wide 34"" Monitor",Electronics,West,1,409.39,0.15
+ORD-10540,2024-10-01,"Ultra-Wide 34"" Monitor",Electronics,North,1,430.13,0.0
+ORD-10366,2023-10-26,"Ultra-Wide 34"" Monitor",Electronics,East,1,420.36,0.0
+ORD-10384,2025-11-22,Smartphone Pro,Electronics,South,2,884.78,0.1
+ORD-10680,2024-10-28,Executive Leather Chair,Furniture,West,1,339.04,0.05
+ORD-10635,2025-04-11,Executive Leather Chair,Furniture,North,2,349.53,0.15
+ORD-10153,2024-11-24,Fast Wireless Charging Pad,Accessories,West,1,26.15,0.0
+ORD-10524,2024-07-21,Mechanical Gaming Keyboard,Electronics,South,3,125.42,0.0
+ORD-10539,2024-01-26,"MacBook Pro 14""",Electronics,East,1,1316.46,0.2
+ORD-10609,2025-06-05,"Ultra-Wide 34"" Monitor",Electronics,Central,2,437.44,0.2
+ORD-10112,2025-08-20,Smartphone Pro,Electronics,North,1,880.92,0.1
+ORD-10227,2025-07-25,Ergonomic Wireless Mouse,Electronics,Central,2,52.02,0.0
+ORD-10530,2024-01-10,Waterproof Laptop Sleeve,Accessories,East,1,30.45,0.0
+ORD-10104,2024-07-15,"MacBook Pro 14""",Electronics,West,3,1306.93,0.0
+ORD-10422,2023-10-14,Mechanical Gaming Keyboard,Electronics,Central,2,115.0,0.15
+ORD-10420,2023-11-07,1080p HD Pro Webcam,Accessories,North,4,71.3,0.0
+ORD-10120,2023-07-06,Minimalist Bookshelf,Furniture,East,3,147.49,0.0
+ORD-10054,2024-06-30,Mechanical Gaming Keyboard,Electronics,South,4,115.29,0.1
+ORD-10152,2025-10-24,USB-C 7-in-1 Hub,Accessories,East,4,44.87,0.1
+ORD-10404,2025-04-22,Waterproof Laptop Sleeve,Accessories,South,1,31.09,0.0
+ORD-10709,2025-10-04,"MacBook Pro 14""",Electronics,South,8,1254.77,0.0
+ORD-10208,2024-11-06,Mechanical Gaming Keyboard,Electronics,Central,1,118.63,0.2
+ORD-10636,2025-10-24,Fast Wireless Charging Pad,Accessories,East,1,24.15,0.2
+ORD-10584,2023-12-31,Executive Leather Chair,Furniture,West,3,357.35,0.15
+ORD-10009,2025-01-28,Executive Leather Chair,Furniture,Central,3,357.05,0.0
+ORD-10612,2025-03-20,Portable 1TB SSD,Accessories,West,2,109.7,0.0
+ORD-10037,2023-05-05,Laser Multifunction Printer,Office Supplies,South,2,219.64,0.15
+ORD-10453,2023-08-05,"Ultra-Wide 34"" Monitor",Electronics,South,1,421.99,0.05
+ORD-10254,2023-06-26,"Ultra-Wide 34"" Monitor",Electronics,West,3,451.47,0.15
+ORD-10304,2024-09-10,Adjustable LED Desk Lamp,Furniture,South,3,38.04,0.2
+ORD-10572,2023-04-22,Fast Wireless Charging Pad,Accessories,West,3,24.57,0.15
+ORD-10545,2023-04-10,Electric Standing Desk,Furniture,North,3,508.09,0.0
+ORD-10553,2023-07-27,USB-C 7-in-1 Hub,Accessories,West,8,45.79,0.05
+ORD-10263,2025-05-03,Laser Multifunction Printer,Office Supplies,East,2,229.94,0.05
+ORD-10298,2023-01-19,Noise-Cancelling Headphones,Electronics,West,10,192.14,0.05
+ORD-10415,2023-07-06,Laser Multifunction Printer,Office Supplies,South,1,223.4,0.15
+ORD-10151,2024-10-31,Heavy-Duty Cross-Cut Shredder,Office Supplies,Central,3,87.3,0.05
+ORD-10600,2025-08-30,Portable 1TB SSD,Accessories,Central,1,105.75,0.0
+ORD-10670,2024-04-15,Fast Wireless Charging Pad,Accessories,East,2,26.13,0.0
+ORD-10489,2023-04-20,Smartphone Pro,Electronics,Central,2,942.69,0.15
+ORD-10148,2025-10-14,Waterproof Laptop Sleeve,Accessories,South,1,30.82,0.05
+ORD-10147,2023-02-14,Fast Wireless Charging Pad,Accessories,North,2,24.43,0.2
+ORD-10625,2023-06-04,1080p HD Pro Webcam,Accessories,West,4,70.91,0.15
+ORD-10698,2023-09-16,Ergonomic Wireless Mouse,Electronics,East,1,48.34,0.05
+ORD-10712,2025-08-07,Laser Multifunction Printer,Office Supplies,North,4,226.09,0.0
+ORD-10349,2025-04-10,Adjustable LED Desk Lamp,Furniture,South,2,39.89,0.2
+ORD-10464,2025-10-18,Adjustable LED Desk Lamp,Furniture,South,1,39.91,0.1
+ORD-10326,2025-10-12,"Smart 4K TV 55""",Electronics,East,3,574.28,0.15
+ORD-10187,2023-04-12,Steel Desk Organizer,Office Supplies,West,2,29.82,0.15
+ORD-10124,2025-10-17,Laser Multifunction Printer,Office Supplies,West,2,223.17,0.05
+ORD-10642,2024-08-03,USB-C 7-in-1 Hub,Accessories,South,10,45.76,0.1
+ORD-10144,2024-08-12,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,6,86.16,0.15
+ORD-10719,2023-09-03,Ergonomic Mesh Chair,Furniture,West,1,266.24,0.2
+ORD-10198,2023-10-30,Smartphone Pro,Electronics,North,1,878.03,0.0
+ORD-10280,2023-02-04,Electric Standing Desk,Furniture,North,2,523.98,0.2
+ORD-10294,2023-10-09,Noise-Cancelling Headphones,Electronics,West,1,209.55,0.2
+ORD-10401,2025-05-26,Smartphone Pro,Electronics,Central,4,925.63,0.0
+ORD-10123,2023-01-03,Premium Gel Pen Pack (10x),Office Supplies,East,1,14.93,0.15
+ORD-10184,2023-01-13,Smartphone Pro,Electronics,North,2,905.96,0.0
+ORD-10203,2025-11-04,Adjustable LED Desk Lamp,Furniture,West,3,40.21,0.0
+ORD-10439,2025-08-24,Ergonomic Mesh Chair,Furniture,Central,8,271.0,0.0
+ORD-10247,2025-12-20,Executive Leather Chair,Furniture,North,1,355.22,0.0
+ORD-10416,2025-11-29,Laser Multifunction Printer,Office Supplies,West,1,218.68,0.0
+ORD-10669,2025-08-01,Portable 1TB SSD,Accessories,South,1,109.79,0.1
+ORD-10130,2025-11-05,"MacBook Pro 14""",Electronics,Central,1,1271.76,0.15
+ORD-10403,2024-08-15,Adjustable LED Desk Lamp,Furniture,South,3,41.93,0.0
+ORD-10596,2023-04-15,Premium Gel Pen Pack (10x),Office Supplies,Central,1,15.5,0.15
+ORD-10588,2023-03-08,Minimalist Bookshelf,Furniture,Central,4,144.03,0.2
+ORD-10683,2023-07-24,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,4,90.49,0.0
+ORD-10220,2024-08-06,Smartphone Pro,Electronics,West,5,879.54,0.0
+ORD-10685,2025-12-29,Executive Spiral Notebook Set,Office Supplies,North,2,19.59,0.15
+ORD-10623,2025-07-01,Executive Leather Chair,Furniture,Central,1,349.53,0.2
+ORD-10688,2023-02-10,Executive Leather Chair,Furniture,Central,8,362.85,0.0
+ORD-10583,2024-03-21,Noise-Cancelling Headphones,Electronics,South,3,204.28,0.2
+ORD-10387,2023-05-09,Adjustable LED Desk Lamp,Furniture,North,1,38.74,0.1
+ORD-10730,2025-04-19,Laser Multifunction Printer,Office Supplies,South,3,220.7,0.0
+ORD-10510,2023-07-02,Smartphone Pro,Electronics,Central,2,937.2,0.1
+ORD-10268,2023-04-14,"Ultra-Wide 34"" Monitor",Electronics,East,2,445.65,0.0
+ORD-10621,2025-01-16,Fast Wireless Charging Pad,Accessories,West,1,24.16,0.0
+ORD-10442,2025-04-01,"Ultra-Wide 34"" Monitor",Electronics,East,3,445.73,0.05
+ORD-10497,2023-05-05,1080p HD Pro Webcam,Accessories,Central,2,69.42,0.1
+ORD-10113,2024-04-23,1080p HD Pro Webcam,Accessories,North,6,71.12,0.1
+ORD-10233,2023-04-01,Executive Leather Chair,Furniture,West,1,360.96,0.2
+ORD-10656,2025-03-26,Laser Multifunction Printer,Office Supplies,South,2,235.69,0.2
+ORD-10374,2023-10-13,Heavy-Duty Cross-Cut Shredder,Office Supplies,West,1,87.76,0.1
+ORD-10234,2025-09-07,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,3,86.06,0.1
+ORD-10597,2025-01-03,Mechanical Gaming Keyboard,Electronics,Central,1,117.8,0.0
+ORD-10318,2025-03-15,Ergonomic Mesh Chair,Furniture,West,3,289.36,0.05
+ORD-10411,2023-04-05,Ergonomic Wireless Mouse,Electronics,West,1,51.67,0.0
+ORD-10674,2024-02-20,1080p HD Pro Webcam,Accessories,North,3,68.98,0.0
+ORD-10359,2023-06-25,Steel Desk Organizer,Office Supplies,East,3,30.88,0.0
+ORD-10259,2025-11-28,Portable 1TB SSD,Accessories,East,2,107.25,0.15
+ORD-10283,2024-05-11,Mechanical Gaming Keyboard,Electronics,West,1,115.31,0.05
+ORD-10377,2023-08-12,Steel Desk Organizer,Office Supplies,West,2,28.99,0.15
+ORD-10385,2025-04-09,Heavy-Duty Cross-Cut Shredder,Office Supplies,Central,2,91.25,0.0
+ORD-10225,2025-07-07,Laser Multifunction Printer,Office Supplies,Central,1,218.93,0.0
+ORD-10715,2023-03-10,Mechanical Gaming Keyboard,Electronics,West,2,123.24,0.0
+ORD-10617,2024-02-02,Mechanical Gaming Keyboard,Electronics,West,4,123.59,0.15
+ORD-10473,2024-09-24,"MacBook Pro 14""",Electronics,North,1,1246.72,0.0
+ORD-10348,2024-09-06,Laser Multifunction Printer,Office Supplies,North,4,233.53,0.0
+ORD-10506,2025-09-21,Minimalist Bookshelf,Furniture,Central,1,143.05,0.0
+ORD-10742,2024-03-14,Adjustable LED Desk Lamp,Furniture,West,1,41.69,0.1
+ORD-10696,2023-04-21,"Ultra-Wide 34"" Monitor",Electronics,East,10,431.02,0.0
+ORD-10679,2025-11-27,Electric Standing Desk,Furniture,North,1,475.58,0.15
+ORD-10644,2025-11-12,Mechanical Gaming Keyboard,Electronics,Central,5,122.22,0.15
+ORD-10637,2024-03-09,Smartphone Pro,Electronics,South,3,887.59,0.0
+ORD-10557,2025-02-02,USB-C 7-in-1 Hub,Accessories,East,2,44.21,0.1
+ORD-10578,2025-10-29,"Ultra-Wide 34"" Monitor",Electronics,West,3,408.68,0.15
+ORD-10086,2024-06-08,Heavy-Duty Cross-Cut Shredder,Office Supplies,North,8,90.94,0.2
+ORD-10243,2023-04-28,Mechanical Gaming Keyboard,Electronics,South,2,118.86,0.2
+ORD-10160,2025-04-15,Waterproof Laptop Sleeve,Accessories,West,1,28.59,0.1
+ORD-10525,2025-11-25,Laser Multifunction Printer,Office Supplies,West,4,237.01,0.15
+ORD-10036,2025-09-23,"Smart 4K TV 55""",Electronics,Central,1,534.46,0.2
+ORD-10541,2024-09-02,Fast Wireless Charging Pad,Accessories,West,2,25.56,0.05
+ORD-10171,2025-09-07,Fast Wireless Charging Pad,Accessories,North,2,25.46,0.1
+ORD-10646,2025-05-09,1080p HD Pro Webcam,Accessories,Central,2,67.16,0.15
+ORD-10638,2025-04-29,Portable 1TB SSD,Accessories,Central,2,109.79,0.0
+ORD-10708,2023-10-07,Mechanical Gaming Keyboard,Electronics,Central,2,119.45,0.2
+ORD-10096,2024-07-26,Waterproof Laptop Sleeve,Accessories,North,2,30.16,0.0
+ORD-10564,2025-06-05,Heavy-Duty Cross-Cut Shredder,Office Supplies,West,3,89.83,0.2
+ORD-10241,2024-08-28,Noise-Cancelling Headphones,Electronics,East,1,204.34,0.1
+ORD-10575,2023-12-03,Minimalist Bookshelf,Furniture,North,2,144.09,0.0
+ORD-10461,2023-03-29,Portable 1TB SSD,Accessories,West,2,106.34,0.2
+ORD-10554,2023-04-13,Smartphone Pro,Electronics,East,4,933.66,0.05
+ORD-10735,2023-04-30,Waterproof Laptop Sleeve,Accessories,North,3,30.08,0.05
+ORD-10207,2025-04-17,Premium Gel Pen Pack (10x),Office Supplies,North,2,14.32,0.05
+ORD-10393,2024-10-06,1080p HD Pro Webcam,Accessories,West,1,66.87,0.0
+ORD-10398,2023-03-27,Executive Spiral Notebook Set,Office Supplies,South,10,20.08,0.0
+ORD-10639,2023-11-27,Executive Spiral Notebook Set,Office Supplies,Central,1,19.04,0.15
+ORD-10218,2025-10-26,Ergonomic Mesh Chair,Furniture,East,4,288.86,0.0
+ORD-10005,2023-07-09,Executive Leather Chair,Furniture,West,2,362.15,0.0
+ORD-10673,2025-10-18,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,4,92.11,0.0
+ORD-10613,2024-08-27,USB-C 7-in-1 Hub,Accessories,East,5,45.06,0.2
+ORD-10547,2024-02-25,Laser Multifunction Printer,Office Supplies,Central,3,225.42,0.2
+ORD-10099,2025-01-25,Adjustable LED Desk Lamp,Furniture,East,10,39.37,0.15
+ORD-10574,2024-12-28,Waterproof Laptop Sleeve,Accessories,North,1,30.13,0.0
+ORD-10407,2025-11-21,Steel Desk Organizer,Office Supplies,North,2,29.85,0.15
+ORD-10503,2023-01-26,Premium Gel Pen Pack (10x),Office Supplies,West,3,15.12,0.0
+ORD-10048,2025-05-17,Portable 1TB SSD,Accessories,East,3,104.53,0.2
+ORD-10033,2023-07-20,Noise-Cancelling Headphones,Electronics,South,8,206.71,0.0
+ORD-10201,2024-07-16,Executive Leather Chair,Furniture,North,1,350.25,0.1
+ORD-10135,2024-11-10,Fast Wireless Charging Pad,Accessories,South,5,23.99,0.0
+ORD-10028,2025-11-18,Mechanical Gaming Keyboard,Electronics,Central,2,119.81,0.2
+ORD-10737,2024-01-31,Ergonomic Mesh Chair,Furniture,Central,6,281.95,0.15
+ORD-10231,2025-03-03,Waterproof Laptop Sleeve,Accessories,East,1,30.73,0.0
+ORD-10490,2024-06-27,Steel Desk Organizer,Office Supplies,Central,1,29.2,0.15
+ORD-10379,2025-11-28,Adjustable LED Desk Lamp,Furniture,Central,1,38.87,0.1
+ORD-10289,2024-08-12,Mechanical Gaming Keyboard,Electronics,East,5,120.51,0.1
+ORD-10419,2023-05-21,Electric Standing Desk,Furniture,South,1,505.51,0.05
+ORD-10392,2025-09-23,Heavy-Duty Cross-Cut Shredder,Office Supplies,South,2,90.48,
+ORD-10593,2024-08-25,Electric Standing Desk,Furniture,North,1,484.34,0.15
+ORD-10499,2025-11-24,1080p HD Pro Webcam,Accessories,South,6,67.52,0.1
+ORD-10139,2024-04-10,Executive Spiral Notebook Set,Office Supplies,North,3,20.95,0.2
+ORD-10063,2024-01-28,Minimalist Bookshelf,Furniture,Central,5,152.65,0.15
+ORD-10472,2023-10-19,Ergonomic Mesh Chair,Furniture,Central,4,289.42,0.1
+ORD-10648,2023-01-03,Fast Wireless Charging Pad,Accessories,Central,1,25.05,
+ORD-10129,2025-11-06,Heavy-Duty Cross-Cut Shredder,Office Supplies,East,1,93.27,0.1
+ORD-10733,2024-03-28,Laser Multifunction Printer,Office Supplies,West,5,218.79,0.2
+ORD-10521,2024-05-31,"Smart 4K TV 55""",Electronics,Central,4,559.74,0.1
+ORD-10065,2024-10-21,Minimalist Bookshelf,Furniture,South,2,152.62,0.2
+ORD-10015,2025-11-09,Electric Standing Desk,Furniture,West,1,518.04,0.0
+ORD-10157,2025-04-16,"MacBook Pro 14""",Electronics,North,1,1358.0,0.1
+ORD-10041,2024-05-03,Smartphone Pro,Electronics,North,1,915.44,0.05
+ORD-10493,2023-08-25,"Ultra-Wide 34"" Monitor",Electronics,North,5,428.74,0.05
+ORD-10380,2025-10-21,"MacBook Pro 14""",Electronics,North,1,1297.75,0.0
+ORD-10188,2025-04-28,Ergonomic Wireless Mouse,Electronics,East,1,50.05,0.0
+ORD-10217,2025-01-23,Premium Gel Pen Pack (10x),Office Supplies,West,2,15.72,0.05
+ORD-10053,2023-12-29,Portable 1TB SSD,Accessories,South,5,106.46,0.1
+ORD-10338,2024-11-06,Noise-Cancelling Headphones,Electronics,East,2,206.66,0.2
+ORD-10296,2024-04-20,Electric Standing Desk,Furniture,North,1,520.65,0.0
+ORD-10252,2025-01-10,Electric Standing Desk,Furniture,West,3,524.25,0.0
+ORD-10462,2025-10-13,Mechanical Gaming Keyboard,Electronics,East,1,119.11,0.0
+ORD-10456,2025-03-22,Executive Leather Chair,Furniture,West,10,341.6,0.0
+ORD-10001,2023-08-17,"Smart 4K TV 55""",Electronics,Central,1,535.96,0.0
+ORD-10270,2025-10-15,"Ultra-Wide 34"" Monitor",Electronics,Central,8,430.22,0.0
+ORD-10202,2023-04-27,Executive Leather Chair,Furniture,Central,4,335.18,0.0
+ORD-10162,2023-05-05,Ergonomic Mesh Chair,Furniture,North,6,293.1,0.1
+ORD-10556,2023-12-16,"Ultra-Wide 34"" Monitor",Electronics,North,1,449.56,0.2
+ORD-10402,2024-12-19,Adjustable LED Desk Lamp,Furniture,East,1,40.15,0.2
+ORD-10477,2023-07-26,"Smart 4K TV 55""",Electronics,West,1,530.0,0.1
+ORD-10106,2023-04-16,Ergonomic Wireless Mouse,Electronics,West,4,49.88,0.1
+ORD-10566,2025-11-01,Fast Wireless Charging Pad,Accessories,East,1,25.91,0.1
+ORD-10390,2023-06-23,Steel Desk Organizer,Office Supplies,East,1,28.84,0.0
+ORD-10002,2023-06-28,Electric Standing Desk,Furniture,Central,1,476.48,0.15
+ORD-10703,2025-12-07,USB-C 7-in-1 Hub,Accessories,West,2,45.27,0.0
+ORD-10562,2023-04-05,Mechanical Gaming Keyboard,Electronics,Central,3,117.76,0.2
+ORD-10081,2023-02-25,"Ultra-Wide 34"" Monitor",Electronics,East,2,414.33,0.0
+ORD-10206,2025-06-18,Adjustable LED Desk Lamp,Furniture,West,1,38.63,0.05
+ORD-10035,2023-01-05,Waterproof Laptop Sleeve,Accessories,West,3,31.27,0.05
+ORD-10509,2024-04-11,Mechanical Gaming Keyboard,Electronics,West,4,119.31,0.05
+ORD-10428,2023-03-23,Fast Wireless Charging Pad,Accessories,West,2,25.01,0.15
+ORD-10455,2023-03-24,Ergonomic Wireless Mouse,Electronics,East,1,49.13,0.0
+ORD-10367,2024-05-30,Fast Wireless Charging Pad,Accessories,South,1,25.22,0.0
+ORD-10092,2023-11-10,Adjustable LED Desk Lamp,Furniture,West,1,41.85,0.15
+ORD-10340,2023-12-11,Steel Desk Organizer,Office Supplies,South,3,29.0,0.1
+ORD-10565,2023-11-01,1080p HD Pro Webcam,Accessories,South,2,72.73,0.0
+ORD-10346,2023-07-17,Ergonomic Mesh Chair,Furniture,East,2,271.36,0.05
+ORD-10242,2025-07-04,Ergonomic Wireless Mouse,Electronics,East,2,52.05,0.1
+ORD-10014,2024-06-22,Executive Spiral Notebook Set,Office Supplies,South,1,20.79,0.0
+ORD-10316,2025-02-05,Fast Wireless Charging Pad,Accessories,West,5,24.86,0.1
+ORD-10601,2024-05-14,Waterproof Laptop Sleeve,Accessories,West,3,29.63,0.0
+ORD-10388,2024-06-21,Executive Spiral Notebook Set,Office Supplies,West,2,20.05,0.15
+ORD-10274,2024-08-14,Noise-Cancelling Headphones,Electronics,Central,2,199.0,0.15
+ORD-10167,2023-02-22,"Smart 4K TV 55""",Electronics,North,1,565.94,0.05
+ORD-10747,2025-03-29,Ergonomic Mesh Chair,Furniture,South,3,286.55,0.1
+ORD-10647,2023-03-21,1080p HD Pro Webcam,Accessories,South,1,70.01,0.1
+ORD-10485,2025-02-14,Minimalist Bookshelf,Furniture,South,2,144.01,0.15
+ORD-10736,2024-03-18,Portable 1TB SSD,Accessories,South,1,105.6,0.1
+ORD-10505,2023-07-26,Premium Gel Pen Pack (10x),Office Supplies,West,4,15.56,0.05
+ORD-10244,2023-03-05,Noise-Cancelling Headphones,Electronics,North,2,203.55,0.0
+ORD-10567,2024-05-08,"Smart 4K TV 55""",Electronics,West,1,525.26,0.2
+ORD-10563,2024-04-03,Waterproof Laptop Sleeve,Accessories,North,3,30.05,0.15
+ORD-10687,2025-07-10,Steel Desk Organizer,Office Supplies,East,2,29.57,0.05
+ORD-10190,2023-01-16,Smartphone Pro,Electronics,East,3,924.05,0.05
+ORD-10700,2023-12-29,Minimalist Bookshelf,Furniture,West,2,151.96,0.15
+ORD-10476,2023-08-16,Waterproof Laptop Sleeve,Accessories,West,1,31.37,0.2
+ORD-10682,2025-03-31,Smartphone Pro,Electronics,South,8,906.42,0.2
+ORD-10511,2025-02-04,1080p HD Pro Webcam,Accessories,Central,1,72.03,0.2
+ORD-10059,2025-11-13,Noise-Cancelling Headphones,Electronics,North,1,193.79,0.1
+ORD-10475,2023-12-30,Waterproof Laptop Sleeve,Accessories,South,1,28.67,0.2
+ORD-10561,2023-03-01,USB-C 7-in-1 Hub,Accessories,West,2,45.91,0.1
+ORD-10253,2023-02-23,Adjustable LED Desk Lamp,Furniture,South,4,39.47,0.15
+ORD-10022,2023-04-29,Noise-Cancelling Headphones,Electronics,North,1,208.93,0.1
+ORD-10314,2024-12-06,Premium Gel Pen Pack (10x),Office Supplies,West,6,15.73,0.0
+ORD-10460,2025-06-27,Portable 1TB SSD,Accessories,North,4,114.45,0.05
+ORD-10161,2024-04-28,Portable 1TB SSD,Accessories,East,1,115.28,0.2
+ORD-10277,2023-03-21,"Smart 4K TV 55""",Electronics,Central,2,566.71,0.0
+ORD-10192,2025-10-21,Executive Leather Chair,Furniture,West,4,335.01,0.0
+ORD-10386,2024-02-09,Minimalist Bookshelf,Furniture,East,3,148.32,0.0
+ORD-10414,2023-12-05,Mechanical Gaming Keyboard,Electronics,West,3,117.66,0.0
+ORD-10492,2025-09-10,"MacBook Pro 14""",Electronics,West,2,1261.89,0.0
+ORD-10344,2023-02-02,Noise-Cancelling Headphones,Electronics,East,1,198.22,0.2
+ORD-10309,2025-01-10,Noise-Cancelling Headphones,Electronics,South,4,192.23,0.15
+ORD-10662,2024-02-03,Noise-Cancelling Headphones,Electronics,South,3,200.2,0.15
+ORD-10131,2025-09-29,Fast Wireless Charging Pad,Accessories,Central,1,25.09,0.15
+ORD-10664,2024-12-24,Executive Spiral Notebook Set,Office Supplies,North,2,20.16,0.2
+ORD-10100,2024-12-21,Steel Desk Organizer,Office Supplies,South,1,29.41,0.2
+ORD-10373,2024-03-05,Executive Leather Chair,Furniture,West,1,361.58,0.1
+ORD-10088,2025-03-23,USB-C 7-in-1 Hub,Accessories,South,3,44.04,0.2
+ORD-10459,2023-06-22,Executive Leather Chair,Furniture,South,1,364.6,0.0
+ORD-10331,2023-04-16,Mechanical Gaming Keyboard,Electronics,South,1,121.25,0.0
+ORD-10215,2023-12-06,Laser Multifunction Printer,Office Supplies,West,3,227.94,0.0
+ORD-10467,2025-10-25,"Smart 4K TV 55""",Electronics,North,1,532.38,0.0
+ORD-10122,2025-07-20,"Smart 4K TV 55""",Electronics,Central,8,540.27,0.1
+ORD-10615,2025-03-18,Electric Standing Desk,Furniture,East,3,490.22,0.2
+ORD-10021,2024-10-25,Electric Standing Desk,Furniture,South,4,521.44,0.05
+ORD-10701,2025-12-08,Premium Gel Pen Pack (10x),Office Supplies,South,1,14.7,0.15
+ORD-10072,2025-06-25,Premium Gel Pen Pack (10x),Office Supplies,South,5,14.88,0.1
+ORD-10107,2023-06-01,Electric Standing Desk,Furniture,North,4,482.58,0.05
+ORD-10271,2024-12-23,"Smart 4K TV 55""",Electronics,West,5,549.71,0.2
+ORD-10436,2023-06-07,Adjustable LED Desk Lamp,Furniture,South,2,39.43,0.15
+ORD-10103,2024-02-02,"Smart 4K TV 55""",Electronics,South,1,532.36,0.15
